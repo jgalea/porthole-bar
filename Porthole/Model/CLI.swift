@@ -62,7 +62,12 @@ struct CLIBackend: CameraBackend {
     }
 
     private func decode<T>(_ out: CLIOutput, _ parse: (Data) throws -> T) throws -> T {
-        guard out.exitCode == 0 else { throw CLIError.failed(Self.firstLine(out.stderr) ?? "The check failed") }
+        guard out.exitCode == 0 else {
+            if out.stderr.contains("unrecognized subcommand") || out.stderr.contains("--json") {
+                throw CLIError.failed("The porthole tool needs updating to report JSON")
+            }
+            throw CLIError.failed(Self.firstLine(out.stderr) ?? "The check failed")
+        }
         do { return try parse(out.stdout) } catch {
             throw CLIError.failed("The porthole tool needs updating to report JSON")
         }

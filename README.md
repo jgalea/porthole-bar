@@ -1,6 +1,6 @@
 # Porthole
 
-A macOS menu bar app that shows whether your Reolink cameras are online and the latest snapshot from each. It drives the [porthole](https://github.com/jgalea/porthole) command-line tool, so it works at home over the LAN and abroad over the P2P relay.
+A macOS menu bar app that shows whether your Reolink cameras are online and the latest snapshot from each. It drives the `porthole` command-line tool, so it works at home over the LAN and abroad over the P2P relay.
 
 ![Porthole popover](docs/popover.png)
 
