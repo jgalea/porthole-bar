@@ -1,0 +1,4 @@
+[
+  {"name":"front-door","model":"Doorbell","hardware":"H1","firmware":"v3.0.0","ip":"192.0.2.10","time":"2026-12-14T20:14:03+00:00","ntp_enabled":true,"via":"local","online":true,"error":null},
+  {"name":"garden","model":null,"hardware":null,"firmware":null,"ip":"192.0.2.11","time":null,"ntp_enabled":null,"via":"relay","online":false,"error":"Remote connection timed out"}
+]
